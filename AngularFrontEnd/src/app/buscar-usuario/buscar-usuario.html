@@ -1,0 +1,42 @@
+<div class="container mt-5">
+  <div class="card">
+    <div class="card-header bg-warning">
+      <h3>Buscar y Actualizar Usuario</h3>
+    </div>
+    <div class="card-body">
+      
+      <div class="input-group mb-3">
+        <input type="text" class="form-control" placeholder="Ingrese Cédula" [(ngModel)]="cedulaBusqueda">
+        <button class="btn btn-outline-secondary" type="button" (click)="buscar()">Buscar</button>
+      </div>
+
+      <div *ngIf="usuarioEncontrado">
+        <hr>
+        <h5>Editar Información</h5>
+        
+        <div class="mb-3">
+            <label class="form-label">Nombre</label>
+            <input type="text" class="form-control" [(ngModel)]="usuarioEncontrado.nombreusuario">
+        </div>
+        
+        <div class="mb-3">
+            <label class="form-label">Teléfono</label>
+            <input type="text" class="form-control" [(ngModel)]="usuarioEncontrado.telefonousuario">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Dirección</label>
+            <input type="text" class="form-control" [(ngModel)]="usuarioEncontrado.direccionusuario">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Correo</label>
+            <input type="text" class="form-control" [(ngModel)]="usuarioEncontrado.correousuario">
+        </div>
+
+        <button class="btn btn-primary w-100" (click)="actualizar()">Actualizar Datos</button>
+      </div>
+
+    </div>
+  </div>
+</div>
